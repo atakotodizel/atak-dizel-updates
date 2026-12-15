@@ -4,7 +4,7 @@
   "displayVersion": "1.1.5",
   "releaseDateUtc": "2026-12-15T11:11:23.6842259+00:00",
   "mandatory": false,
-  "downloadUrl": "https://atakparts.com/updates/atak-diesel/ATAK-DIESEL-1.1.5.exe",
+  "downloadUrl": "https://github.com/atakotodizel/atak-dizel-updates/releases/download/v1.1.5/ATAK-DIESEL-1.1.5.exe",
   "sha256": "D65BCBC1F6C72C61B21B80486FC64E60F5651E5F3E134DF9806DB368F50F64A0",
   "sizeBytes": 68938752,
   "releaseNotes": "ATAK DIESEL 1.1.5 güncellemesi."
